@@ -202,7 +202,7 @@ const normalizeId = (id: unknown): string => String(id || '').trim().toLowerCase
 
 const biocondaPackagesById = new Map<string, string>(
   biocondaPackageMappings.map(
-    ({ biotoolsID, biocondaPackage }): [string, string] => [
+    ({ biotoolsID, bioconda_package: biocondaPackage }): [string, string] => [
       normalizeId(biotoolsID),
       biocondaPackage
     ]
