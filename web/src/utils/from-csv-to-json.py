@@ -1,10 +1,9 @@
-
 import pandas as pd
 from sys import argv
 
 # Default configuration
-DEFAULT_CSV_FILE = "home/ubuntu/Cloud4Sams/web/src/utils/bioconda_repository_audit.csv"
-DEFAULT_JSON_FILE = "home/ubuntu/Cloud4Sams/web/src/static/bioconda-packages.json"
+DEFAULT_CSV_FILE = "/home/ubuntu/Cloud4Sams/web/src/utils/bioconda_repository_audit.csv"
+DEFAULT_JSON_FILE = "/home/ubuntu/Cloud4Sams/web/src/static/bioconda-packages.json"
 DEFAULT_COLS = ["biotoolsID", "bioconda_package"]
 
 
