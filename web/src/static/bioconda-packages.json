@@ -1,718 +1,4034 @@
-﻿[
+[
     {
-        "biotoolsID":  "tipp",
-        "biocondaPackage":  "tipp"
+        "biotoolsID":"itsonedb",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "ganon",
-        "biocondaPackage":  "ganon"
+        "biotoolsID":"tipp",
+        "bioconda_package":"tipp"
     },
     {
-        "biotoolsID":  "motus",
-        "biocondaPackage":  "motus"
+        "biotoolsID":"ganon",
+        "bioconda_package":"ganon"
     },
     {
-        "biotoolsID":  "metaphlan",
-        "biocondaPackage":  "metaphlan"
+        "biotoolsID":"motus",
+        "bioconda_package":"motus"
     },
     {
-        "biotoolsID":  "kraken2",
-        "biocondaPackage":  "kraken2"
+        "biotoolsID":"metaphlan",
+        "bioconda_package":"metaphlan"
     },
     {
-        "biotoolsID":  "singlem",
-        "biocondaPackage":  "singlem"
+        "biotoolsID":"kraken2",
+        "bioconda_package":"kraken2"
     },
     {
-        "biotoolsID":  "meteor",
-        "biocondaPackage":  "meteor"
+        "biotoolsID":"singlem",
+        "bioconda_package":"singlem"
     },
     {
-        "biotoolsID":  "sylph",
-        "biocondaPackage":  "sylph"
+        "biotoolsID":"meteor",
+        "bioconda_package":"meteor"
     },
     {
-        "biotoolsID":  "centrifuger",
-        "biocondaPackage":  "centrifuger"
+        "biotoolsID":"sylph",
+        "bioconda_package":"sylph"
     },
     {
-        "biotoolsID":  "crocodeel",
-        "biocondaPackage":  "crocodeel"
+        "biotoolsID":"centrifuger",
+        "bioconda_package":"centrifuger"
     },
     {
-        "biotoolsID":  "adapt",
-        "biocondaPackage":  "adapt"
+        "biotoolsID":"motus-db",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "eefinder",
-        "biocondaPackage":  "eefinder"
+        "biotoolsID":"MicrobiomeR",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "fmh-funprofiler",
-        "biocondaPackage":  "fmh-funprofiler"
+        "biotoolsID":"globdb",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "gmwi2",
-        "biocondaPackage":  "gmwi2"
+        "biotoolsID":"crocodeel",
+        "bioconda_package":"crocodeel"
     },
     {
-        "biotoolsID":  "comparem2",
-        "biocondaPackage":  "comparem2"
+        "biotoolsID":"incremental_naive_bayes_classifier",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "adtoolbox",
-        "biocondaPackage":  "adtoolbox"
+        "biotoolsID":"secondary_metabolism_collaboratory",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "taxor",
-        "biocondaPackage":  "taxor"
+        "biotoolsID":"amphibian_genomics_consortium",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "condiga",
-        "biocondaPackage":  "condiga"
+        "biotoolsID":"plastic",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "cayman",
-        "biocondaPackage":  "cayman"
+        "biotoolsID":"metacompare_20",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metamobilepicker",
-        "biocondaPackage":  "metamobilepicker"
+        "biotoolsID":"adapt",
+        "bioconda_package":"adapt"
     },
     {
-        "biotoolsID":  "yacht",
-        "biocondaPackage":  "yacht"
+        "biotoolsID":"closha_20",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "bmtagger",
-        "biocondaPackage":  "bmtagger"
+        "biotoolsID":"lefser",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "krona",
-        "biocondaPackage":  "krona"
+        "biotoolsID":"eefinder",
+        "bioconda_package":"eefinder"
     },
     {
-        "biotoolsID":  "metasbt",
-        "biocondaPackage":  "metasbt"
+        "biotoolsID":"magqual",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "eukrep",
-        "biocondaPackage":  "eukrep"
+        "biotoolsID":"novolign",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "eukcc",
-        "biocondaPackage":  "eukcc"
+        "biotoolsID":"hifibgc",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "bracken",
-        "biocondaPackage":  "bracken"
+        "biotoolsID":"captvred",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "fastspar",
-        "biocondaPackage":  "fastspar"
+        "biotoolsID":"telcomb",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "phylophlan",
-        "biocondaPackage":  "phylophlan"
+        "biotoolsID":"pan-draft",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metagem",
-        "biocondaPackage":  "metagem"
+        "biotoolsID":"jovian",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "checkm2",
-        "biocondaPackage":  "checkm2"
+        "biotoolsID":"ianvilworkflow",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "chewbbaca",
-        "biocondaPackage":  "chewbbaca"
+        "biotoolsID":"fmh-funprofiler",
+        "bioconda_package":"fmh-funprofiler"
     },
     {
-        "biotoolsID":  "magneto",
-        "biocondaPackage":  "magneto"
+        "biotoolsID":"pptstab",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "binette",
-        "biocondaPackage":  "binette"
+        "biotoolsID":"gmwi2",
+        "bioconda_package":"gmwi2"
     },
     {
-        "biotoolsID":  "fairy",
-        "biocondaPackage":  "fairy"
+        "biotoolsID":"smeta",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "cami-amber",
-        "biocondaPackage":  "cami-amber"
+        "biotoolsID":"comparem2",
+        "bioconda_package":"comparem2"
     },
     {
-        "biotoolsID":  "metamdbg",
-        "biocondaPackage":  "metamdbg"
+        "biotoolsID":"maginator",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metacluster",
-        "biocondaPackage":  "metacluster"
+        "biotoolsID":"castanet",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "super-focus",
-        "biocondaPackage":  "super-focus"
+        "biotoolsID":"adtoolbox",
+        "bioconda_package":"adtoolbox"
     },
     {
-        "biotoolsID":  "tag",
-        "biocondaPackage":  "tag"
+        "biotoolsID":"pharokka-gv",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "manta",
-        "biocondaPackage":  "manta"
+        "biotoolsID":"vmgc",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metaphyler",
-        "biocondaPackage":  "metaphyler"
+        "biotoolsID":"syntracker",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "intemap",
-        "biocondaPackage":  "intemap"
+        "biotoolsID":"rnacmap3",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metaxa",
-        "biocondaPackage":  "metaxa"
+        "biotoolsID":"seqcode_administered_seqcode",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "rapsearch",
-        "biocondaPackage":  "rapsearch"
+        "biotoolsID":"taxor",
+        "bioconda_package":"taxor"
     },
     {
-        "biotoolsID":  "ditasic",
-        "biocondaPackage":  "ditasic"
+        "biotoolsID":"mash-ocean_10",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "paladin",
-        "biocondaPackage":  "paladin"
+        "biotoolsID":"frac-kmc",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "groot",
-        "biocondaPackage":  "groot"
+        "biotoolsID":"entourage",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "prinseq",
-        "biocondaPackage":  "prinseq"
+        "biotoolsID":"phixxer",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "kraken",
-        "biocondaPackage":  "kraken"
+        "biotoolsID":"omd_curation_toolkit",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "centrifuge",
-        "biocondaPackage":  "centrifuge"
+        "biotoolsID":"spaam",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "shorah",
-        "biocondaPackage":  "shorah"
+        "biotoolsID":"mibianto",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "express",
-        "biocondaPackage":  "express"
+        "biotoolsID":"anvilworkflow",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "binsanity",
-        "biocondaPackage":  "binsanity"
+        "biotoolsID":"quickvariants",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "graphlan",
-        "biocondaPackage":  "graphlan"
+        "biotoolsID":"insaflu-televir",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "pandaseq",
-        "biocondaPackage":  "pandaseq"
+        "biotoolsID":"mora",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "picrust",
-        "biocondaPackage":  "picrust"
+        "biotoolsID":"condiga",
+        "bioconda_package":"condiga"
     },
     {
-        "biotoolsID":  "jorg",
-        "biocondaPackage":  "jorg"
+        "biotoolsID":"lambda3",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "seqan",
-        "biocondaPackage":  "seqan"
+        "biotoolsID":"amplidiff",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "phist",
-        "biocondaPackage":  "phist"
+        "biotoolsID":"rhodoblastus_asticcacaulis",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metaplatanus",
-        "biocondaPackage":  "metaplatanus"
+        "biotoolsID":"nanometa_live",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "abawaca",
-        "biocondaPackage":  "abawaca"
+        "biotoolsID":"cellbarcode",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "frogs",
-        "biocondaPackage":  "frogs"
+        "biotoolsID":"deepmptb",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "anvio",
-        "biocondaPackage":  "anvio"
+        "biotoolsID":"cayman",
+        "bioconda_package":"cayman"
     },
     {
-        "biotoolsID":  "strainge",
-        "biocondaPackage":  "strainge"
+        "biotoolsID":"jams",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "plasticdb",
-        "biocondaPackage":  "plasticdb"
+        "biotoolsID":"metamobilepicker",
+        "bioconda_package":"metamobilepicker"
     },
     {
-        "biotoolsID":  "eggnog-mapper",
-        "biocondaPackage":  "eggnog-mapper"
+        "biotoolsID":"deepmsa2",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "strainscan",
-        "biocondaPackage":  "strainscan"
+        "biotoolsID":"yacht",
+        "bioconda_package":"yacht"
     },
     {
-        "biotoolsID":  "opfi",
-        "biocondaPackage":  "opfi"
+        "biotoolsID":"african_human_microbiome_portal",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "vrhyme",
-        "biocondaPackage":  "vrhyme"
+        "biotoolsID":"metagwgs",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "snikt",
-        "biocondaPackage":  "snikt"
+        "biotoolsID":"easy16s",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "markermag",
-        "biocondaPackage":  "markermag"
+        "biotoolsID":"MMseqs2",
+        "bioconda_package":"mmseqs2"
     },
     {
-        "biotoolsID":  "contignet",
-        "biocondaPackage":  "contignet"
+        "biotoolsID":"bmtagger",
+        "bioconda_package":"bmtagger"
     },
     {
-        "biotoolsID":  "hamroaster",
-        "biocondaPackage":  "hamroaster"
+        "biotoolsID":"metaboanalyst",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "scnic",
-        "biocondaPackage":  "scnic"
+        "biotoolsID":"krona",
+        "bioconda_package":"krona"
     },
     {
-        "biotoolsID":  "motulizer",
-        "biocondaPackage":  "motulizer"
+        "biotoolsID":"shaman",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "expam",
-        "biocondaPackage":  "expam"
+        "biotoolsID":"omicflow",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "mtsv",
-        "biocondaPackage":  "mtsv"
+        "biotoolsID":"metasbt",
+        "bioconda_package":"metasbt"
     },
     {
-        "biotoolsID":  "lmas",
-        "biocondaPackage":  "lmas"
+        "biotoolsID":"eukrep",
+        "bioconda_package":"eukrep"
     },
     {
-        "biotoolsID":  "metacortex",
-        "biocondaPackage":  "metacortex"
+        "biotoolsID":"eukcc",
+        "bioconda_package":"eukcc"
     },
     {
-        "biotoolsID":  "humann",
-        "biocondaPackage":  "humann"
+        "biotoolsID":"silvangs",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "matam",
-        "biocondaPackage":  "matam"
+        "biotoolsID":"qiime2",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "colabfold",
-        "biocondaPackage":  "colabfold"
+        "biotoolsID":"Flye",
+        "bioconda_package":"flye"
     },
     {
-        "biotoolsID":  "vamb",
-        "biocondaPackage":  "vamb"
+        "biotoolsID":"pavian",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "megahit",
-        "biocondaPackage":  "megahit"
+        "biotoolsID":"bracken",
+        "bioconda_package":"bracken"
     },
     {
-        "biotoolsID":  "reago",
-        "biocondaPackage":  "reago"
+        "biotoolsID":"fastspar",
+        "bioconda_package":"fastspar"
     },
     {
-        "biotoolsID":  "vsearch",
-        "biocondaPackage":  "vsearch"
+        "biotoolsID":"phylophlan",
+        "bioconda_package":"phylophlan"
     },
     {
-        "biotoolsID":  "drep",
-        "biocondaPackage":  "drep"
+        "biotoolsID":"fastspar-tool",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "mash",
-        "biocondaPackage":  "mash"
+        "biotoolsID":"krakenparser",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "picrust2",
-        "biocondaPackage":  "picrust2"
+        "biotoolsID":"human_microbiome_compendium",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "mgcod",
-        "biocondaPackage":  "mgcod"
+        "biotoolsID":"metagem",
+        "bioconda_package":"metagem"
     },
     {
-        "biotoolsID":  "resmico",
-        "biocondaPackage":  "resmico"
+        "biotoolsID":"mudoger",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "plassembler",
-        "biocondaPackage":  "plassembler"
+        "biotoolsID":"marinemetagenomedb",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "kaiju",
-        "biocondaPackage":  "kaiju"
+        "biotoolsID":"animalassociatedmetagenomedb",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "phabox",
-        "biocondaPackage":  "phabox"
+        "biotoolsID":"checkm2",
+        "bioconda_package":"checkm2"
     },
     {
-        "biotoolsID":  "maast",
-        "biocondaPackage":  "maast"
+        "biotoolsID":"chewbbaca",
+        "bioconda_package":"chewbbaca"
     },
     {
-        "biotoolsID":  "hocort",
-        "biocondaPackage":  "hocort"
+        "biotoolsID":"magneto",
+        "bioconda_package":"magneto"
     },
     {
-        "biotoolsID":  "metanovo",
-        "biocondaPackage":  "metanovo"
+        "biotoolsID":"binette",
+        "bioconda_package":"binette"
     },
     {
-        "biotoolsID":  "semibin",
-        "biocondaPackage":  "semibin"
+        "biotoolsID":"fairy",
+        "bioconda_package":"fairy"
     },
     {
-        "biotoolsID":  "hostile",
-        "biocondaPackage":  "hostile"
+        "biotoolsID":"cami-amber",
+        "bioconda_package":"cami-amber"
     },
     {
-        "biotoolsID":  "virsorter",
-        "biocondaPackage":  "virsorter"
+        "biotoolsID":"mmp",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "hybracter",
-        "biocondaPackage":  "hybracter"
+        "biotoolsID":"metamdbg",
+        "bioconda_package":"metamdbg"
     },
     {
-        "biotoolsID":  "fargene",
-        "biocondaPackage":  "fargene"
+        "biotoolsID":"metabin",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "mob_suite",
-        "biocondaPackage":  "mob_suite"
+        "biotoolsID":"bagel2",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "kraken-biom",
-        "biocondaPackage":  "kraken-biom"
+        "biotoolsID":"amordad",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "instrain",
-        "biocondaPackage":  "instrain"
+        "biotoolsID":"amphoranet",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "kleborate",
-        "biocondaPackage":  "kleborate"
+        "biotoolsID":"metanet",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "valet",
-        "biocondaPackage":  "valet"
+        "biotoolsID":"proportal",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "plasflow",
-        "biocondaPackage":  "plasflow"
+        "biotoolsID":"mltreemap",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "dram",
-        "biocondaPackage":  "dram"
+        "biotoolsID":"issake",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "coverm",
-        "biocondaPackage":  "coverm"
+        "biotoolsID":"metacluster",
+        "bioconda_package":"metacluster"
     },
     {
-        "biotoolsID":  "concoct",
-        "biocondaPackage":  "concoct"
+        "biotoolsID":"super-focus",
+        "bioconda_package":"super-focus"
     },
     {
-        "biotoolsID":  "sonneityping",
-        "biocondaPackage":  "sonneityping"
+        "biotoolsID":"meta-storms",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "mess",
-        "biocondaPackage":  "mess"
+        "biotoolsID":"oligocounter",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "freyja",
-        "biocondaPackage":  "freyja"
+        "biotoolsID":"sigma",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "mg-toolkit",
-        "biocondaPackage":  "mg-toolkit"
+        "biotoolsID":"microbegps",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "taxpasta",
-        "biocondaPackage":  "taxpasta"
+        "biotoolsID":"metagun",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "binning_refiner",
-        "biocondaPackage":  "binning_refiner"
+        "biotoolsID":"p2cs",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "lotus2",
-        "biocondaPackage":  "lotus2"
+        "biotoolsID":"tag",
+        "bioconda_package":"tag"
     },
     {
-        "biotoolsID":  "pharokka",
-        "biocondaPackage":  "pharokka"
+        "biotoolsID":"metaxa2",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "krakentools",
-        "biocondaPackage":  "krakentools"
+        "biotoolsID":"xander",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "stecfinder",
-        "biocondaPackage":  "stecfinder"
+        "biotoolsID":"omega",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "orfm",
-        "biocondaPackage":  "orfm"
+        "biotoolsID":"sfa-spa",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "minced",
-        "biocondaPackage":  "minced"
+        "biotoolsID":"mcagui",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "whokaryote",
-        "biocondaPackage":  "whokaryote"
+        "biotoolsID":"taxonomic_metagenome_tool",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "flextaxd",
-        "biocondaPackage":  "flextaxd"
+        "biotoolsID":"manta",
+        "bioconda_package":"manta"
     },
     {
-        "biotoolsID":  "metacoag",
-        "biocondaPackage":  "metacoag"
+        "biotoolsID":"regent",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "proovframe",
-        "biocondaPackage":  "proovframe"
+        "biotoolsID":"tango-taxon",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "bakdrive",
-        "biocondaPackage":  "bakdrive"
+        "biotoolsID":"metamix",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "diting",
-        "biocondaPackage":  "diting"
+        "biotoolsID":"metaphyler",
+        "bioconda_package":"metaphyler"
     },
     {
-        "biotoolsID":  "squeegee",
-        "biocondaPackage":  "squeegee"
+        "biotoolsID":"metacram",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metabinner",
-        "biocondaPackage":  "metabinner"
+        "biotoolsID":"ipage",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "seqscreen",
-        "biocondaPackage":  "seqscreen"
+        "biotoolsID":"fhitings",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "renano",
-        "biocondaPackage":  "renano"
+        "biotoolsID":"sequedex",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metagraph",
-        "biocondaPackage":  "metagraph"
+        "biotoolsID":"dirichletmultinomial",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "nanospring",
-        "biocondaPackage":  "nanospring"
+        "biotoolsID":"meta-gecko",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "orforise",
-        "biocondaPackage":  "orforise"
+        "biotoolsID":"metagenome-kin",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "homopolish",
-        "biocondaPackage":  "homopolish"
+        "biotoolsID":"tagcleaner",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "soapdenovo2",
-        "biocondaPackage":  "soapdenovo2"
+        "biotoolsID":"metagenassist",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metamaps",
-        "biocondaPackage":  "metamaps"
+        "biotoolsID":"catchall",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "hclust2",
-        "biocondaPackage":  "hclust2"
+        "biotoolsID":"facs",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "groopm",
-        "biocondaPackage":  "groopm"
+        "biotoolsID":"gk_arrays",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "focus",
-        "biocondaPackage":  "focus"
+        "biotoolsID":"metagenomefeatures",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "mosca",
-        "biocondaPackage":  "mosca"
+        "biotoolsID":"ccrepe",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "coptr",
-        "biocondaPackage":  "coptr"
+        "biotoolsID":"metasim",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "bbmap",
-        "biocondaPackage":  "bbmap"
+        "biotoolsID":"pathostat",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "macrel",
-        "biocondaPackage":  "macrel"
+        "biotoolsID":"she-ra",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "kmtricks",
-        "biocondaPackage":  "kmtricks"
+        "biotoolsID":"smashcommunity",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "phirbo",
-        "biocondaPackage":  "phirbo"
+        "biotoolsID":"stamp-metagenomic",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "pgcgap",
-        "biocondaPackage":  "pgcgap"
+        "biotoolsID":"megx.net",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "virstrain",
-        "biocondaPackage":  "virstrain"
+        "biotoolsID":"geneious",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "viralrecall",
-        "biocondaPackage":  "viralrecall"
+        "biotoolsID":"cclasso",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "fastv",
-        "biocondaPackage":  "fastv"
+        "biotoolsID":"rrnaselector",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "treesapp",
-        "biocondaPackage":  "treesapp"
+        "biotoolsID":"amphoravizu",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "datma",
-        "biocondaPackage":  "datma"
+        "biotoolsID":"rebacca",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "microbeannotator",
-        "biocondaPackage":  "microbeannotator"
+        "biotoolsID":"intemap",
+        "bioconda_package":"intemap"
     },
     {
-        "biotoolsID":  "metalign",
-        "biocondaPackage":  "metalign"
+        "biotoolsID":"seed",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "megapath",
-        "biocondaPackage":  "megapath"
+        "biotoolsID":"primers4clades",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "seeker",
-        "biocondaPackage":  "seeker"
+        "biotoolsID":"mg-rast",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "komb",
-        "biocondaPackage":  "komb"
+        "biotoolsID":"metabiome",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "scapp",
-        "biocondaPackage":  "scapp"
+        "biotoolsID":"megraft",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "checkv",
-        "biocondaPackage":  "checkv"
+        "biotoolsID":"metaxa",
+        "bioconda_package":"metaxa"
     },
     {
-        "biotoolsID":  "bttoxin_digger",
-        "biocondaPackage":  "bttoxin_digger"
+        "biotoolsID":"mtr",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "rfplasmid",
-        "biocondaPackage":  "rfplasmid"
+        "biotoolsID":"rapsearch",
+        "bioconda_package":"rapsearch"
     },
     {
-        "biotoolsID":  "balrog",
-        "biocondaPackage":  "balrog"
+        "biotoolsID":"orphelia",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "pstrain",
-        "biocondaPackage":  "pstrain"
+        "biotoolsID":"ffas",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "gretel",
-        "biocondaPackage":  "gretel"
+        "biotoolsID":"mgx",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "graphbin",
-        "biocondaPackage":  "graphbin"
+        "biotoolsID":"v-xtractor",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "phyloflash",
-        "biocondaPackage":  "phyloflash"
+        "biotoolsID":"imp_omic",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "phigaro",
-        "biocondaPackage":  "phigaro"
+        "biotoolsID":"mambo",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "phylogenize",
-        "biocondaPackage":  "phylogenize"
+        "biotoolsID":"phymm",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "kssd",
-        "biocondaPackage":  "kssd"
+        "biotoolsID":"micropattern",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "progenomes",
-        "biocondaPackage":  "progenomes"
+        "biotoolsID":"bagel4",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "contigtax",
-        "biocondaPackage":  "contigtax"
+        "biotoolsID":"mgmapper",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "itsxpress",
-        "biocondaPackage":  "itsxpress"
+        "biotoolsID":"hpviewer",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "simka",
-        "biocondaPackage":  "simka"
+        "biotoolsID":"biobakery",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "metasnv",
-        "biocondaPackage":  "metasnv"
+        "biotoolsID":"virapipe",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "traitar",
-        "biocondaPackage":  "traitar"
+        "biotoolsID":"superfamily",
+        "bioconda_package":null
     },
     {
-        "biotoolsID":  "graftm",
-        "biocondaPackage":  "graftm"
+        "biotoolsID":"ditasic",
+        "bioconda_package":"ditasic"
+    },
+    {
+        "biotoolsID":"metakallisto",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"paladin",
+        "bioconda_package":"paladin"
+    },
+    {
+        "biotoolsID":"ergo",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"groot",
+        "bioconda_package":"groot"
+    },
+    {
+        "biotoolsID":"busybee",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"minion_synthmetagenome",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metalims",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"asaim",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metacomp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cangs",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"prinseq",
+        "bioconda_package":"prinseq"
+    },
+    {
+        "biotoolsID":"MetAML",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"sear",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kraken",
+        "bioconda_package":"kraken"
+    },
+    {
+        "biotoolsID":"bagel3",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"deconseq",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"amphora",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"centrifuge",
+        "bioconda_package":"centrifuge"
+    },
+    {
+        "biotoolsID":"megan6",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaquast",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phylosift",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"samsa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"shorah",
+        "bioconda_package":"shorah"
+    },
+    {
+        "biotoolsID":"frogs_affiliations_stat",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"frogs_demultiplex",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"frogs_clustering",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"frogs_clusters_stat",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"frogs_normalisation",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"frogs_affiliation_otu",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"crop",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MetaSpark",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kmerPyramid",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"FinisherSC",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"BinDash",
+        "bioconda_package":"bindash"
+    },
+    {
+        "biotoolsID":"GLOSSary",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"express",
+        "bioconda_package":"express"
+    },
+    {
+        "biotoolsID":"MetaQUBIC",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ANPELA",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Linclust",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Ocean_Gene_Atlas",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"RAPPAS",
+        "bioconda_package":"rappas"
+    },
+    {
+        "biotoolsID":"Plass",
+        "bioconda_package":"plass"
+    },
+    {
+        "biotoolsID":"binsanity",
+        "bioconda_package":"binsanity"
+    },
+    {
+        "biotoolsID":"binning",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mocat",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ipath",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"enterotyping",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"apples-phylogeny",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"atlas-genome",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gutMDisorder",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"BiomeNet",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"IMG-ABC",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"DeepMSA",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"DNCON2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MAGO",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MDiNE",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"EFI",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MetaMiner",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MGnify",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"miComplete",
+        "bioconda_package":"micomplete"
+    },
+    {
+        "biotoolsID":"FreeHi-C",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"PhyloMagnet",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"microbiomebpr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MEGARes_2.0",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"CARD",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gctype",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"humanmetagenomedb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"readfish",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kimi",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"lathe",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"crisprcastyper",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"luevari",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"dbcan-pul",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mmge",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"goldb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cafe-r",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ldm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"genometa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"GTDB-Tk",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"img_m",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"doe_joint_genome_institute_genome_portal",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ebi_metagenomics",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"jgi_genome_portal",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mebs",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metastats",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mp3",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"soapnuke",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"biome",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"graphlan",
+        "bioconda_package":"graphlan"
+    },
+    {
+        "biotoolsID":"magpy",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metawrap",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"minpath",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pandaseq",
+        "bioconda_package":"pandaseq"
+    },
+    {
+        "biotoolsID":"picrust",
+        "bioconda_package":"picrust"
+    },
+    {
+        "biotoolsID":"squeezemeta",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"discount-kmer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"inetmodels",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"jorg",
+        "bioconda_package":"jorg"
+    },
+    {
+        "biotoolsID":"myclade",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"omeclust",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"seqan",
+        "bioconda_package":"seqan"
+    },
+    {
+        "biotoolsID":"pzlast",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"respipe",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"sparsedossa2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"eggnog-mapper-v2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"anastasia",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phist",
+        "bioconda_package":"phist"
+    },
+    {
+        "biotoolsID":"codacore",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaplatanus",
+        "bioconda_package":"metaplatanus"
+    },
+    {
+        "biotoolsID":"gutmgene",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"abawaca",
+        "bioconda_package":"abawaca"
+    },
+    {
+        "biotoolsID":"frogs",
+        "bioconda_package":"frogs"
+    },
+    {
+        "biotoolsID":"deepnec",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ham-art",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"anvio",
+        "bioconda_package":"anvio"
+    },
+    {
+        "biotoolsID":"virsearcher",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metapopr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"movis",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"strainge",
+        "bioconda_package":"strainge"
+    },
+    {
+        "biotoolsID":"MetaBAT_2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"plasticdb",
+        "bioconda_package":"plasticdb"
+    },
+    {
+        "biotoolsID":"GTDB",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"emerald_metagenomics_annotations_pipeline",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"eggnog-mapper",
+        "bioconda_package":"eggnog-mapper"
+    },
+    {
+        "biotoolsID":"omaru",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"strainscan",
+        "bioconda_package":"strainscan"
+    },
+    {
+        "biotoolsID":"alfatclust",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cnnpogtp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"selenergyperm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"opfi",
+        "bioconda_package":"opfi"
+    },
+    {
+        "biotoolsID":"nanoforms",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nano2ngs-muta",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mvib",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mbdenoise",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kemet",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hifine",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"vrhyme",
+        "bioconda_package":"vrhyme"
+    },
+    {
+        "biotoolsID":"deephiscom",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"exodus",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"megad",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"islandcompare",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rawMSA",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"umgap",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"snikt",
+        "bioconda_package":"snikt"
+    },
+    {
+        "biotoolsID":"markerml",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"markermag",
+        "bioconda_package":"markermag"
+    },
+    {
+        "biotoolsID":"contignet",
+        "bioconda_package":"contignet"
+    },
+    {
+        "biotoolsID":"genetolist",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gecoviz",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"funomic",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"fraggenescanrs",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pathonoia",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hamroaster",
+        "bioconda_package":"hamroaster"
+    },
+    {
+        "biotoolsID":"endor",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"tucuxi-blast",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"strainxpress",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"scnic",
+        "bioconda_package":"scnic"
+    },
+    {
+        "biotoolsID":"lrbinner",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"fast-hbr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ch-bin",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"prokounter",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"motulizer",
+        "bioconda_package":"motulizer"
+    },
+    {
+        "biotoolsID":"expam",
+        "bioconda_package":"expam"
+    },
+    {
+        "biotoolsID":"inherit",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"propan",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mtrader",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"veba",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"16s-itgdb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mobileog-db",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"recruitploteasy",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"poms",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"minto",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"chemfont",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"deeptoa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaphage",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"SulfAtlas",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cramdb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"dbcan-seq",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"eggnog",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mtsv",
+        "bioconda_package":"mtsv"
+    },
+    {
+        "biotoolsID":"img_vr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metagt",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mecaf",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kargamobile",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"benchdamic",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"codetta",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"prawns",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"lmas",
+        "bioconda_package":"lmas"
+    },
+    {
+        "biotoolsID":"midas2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gmwi-webtool",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"viralcc",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"strainselect",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phagetailfinder",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mpass",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metacortex",
+        "bioconda_package":"metacortex"
+    },
+    {
+        "biotoolsID":"humann",
+        "bioconda_package":"humann"
+    },
+    {
+        "biotoolsID":"matam",
+        "bioconda_package":"matam"
+    },
+    {
+        "biotoolsID":"sortmerna",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Crossmapper",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"snakemags",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"tampa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kmeranalyzer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"sourcefinder",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rvdb-prot",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"colabfold",
+        "bioconda_package":"colabfold"
+    },
+    {
+        "biotoolsID":"baseless",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rhometa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"viroprofiler",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gpmeta",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kargva",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"crispr_cas_docker",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"vamb",
+        "bioconda_package":"vamb"
+    },
+    {
+        "biotoolsID":"genovi",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"planet_microbe",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"planetmicrobe",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"megahit",
+        "bioconda_package":"megahit"
+    },
+    {
+        "biotoolsID":"metagenomeseq",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"dastool",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"reago",
+        "bioconda_package":"reago"
+    },
+    {
+        "biotoolsID":"vsearch",
+        "bioconda_package":"vsearch"
+    },
+    {
+        "biotoolsID":"dada2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"drep",
+        "bioconda_package":"drep"
+    },
+    {
+        "biotoolsID":"lineagespot",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mash",
+        "bioconda_package":"mash"
+    },
+    {
+        "biotoolsID":"maxbin",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MetaEuk",
+        "bioconda_package":"metaeuk"
+    },
+    {
+        "biotoolsID":"Mykrobe",
+        "bioconda_package":"mykrobe"
+    },
+    {
+        "biotoolsID":"picrust2",
+        "bioconda_package":"picrust2"
+    },
+    {
+        "biotoolsID":"Recentrifuge",
+        "bioconda_package":"recentrifuge"
+    },
+    {
+        "biotoolsID":"posmm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"palidis4",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"badass",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cathai",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rawhash",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metashot",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pyc2mc",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"npomix",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mixs-sa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"webquast",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phastest",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"dpcfam-uhgp50",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kount",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mgcod",
+        "bioconda_package":"mgcod"
+    },
+    {
+        "biotoolsID":"resmico",
+        "bioconda_package":"resmico"
+    },
+    {
+        "biotoolsID":"pc_mer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"depp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bioseq_diabolo",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"viga",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ggpicrust2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"binarena",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"idelucs",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"plassembler",
+        "bioconda_package":"plassembler"
+    },
+    {
+        "biotoolsID":"mminp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kaiju",
+        "bioconda_package":"kaiju"
+    },
+    {
+        "biotoolsID":"phabox",
+        "bioconda_package":"phabox"
+    },
+    {
+        "biotoolsID":"maast",
+        "bioconda_package":"maast"
+    },
+    {
+        "biotoolsID":"metaspectrast",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ocean_read_atlas",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hocort",
+        "bioconda_package":"hocort"
+    },
+    {
+        "biotoolsID":"virify",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaspades",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"coronaspades",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metanovo",
+        "bioconda_package":"metanovo"
+    },
+    {
+        "biotoolsID":"checkm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"semibin",
+        "bioconda_package":"semibin"
+    },
+    {
+        "biotoolsID":"cat_bins",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cgmsi",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"abc_humi",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"animalmetaomics",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nmpfamsdb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"spire",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hifun",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"sandpiper",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"argem",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hostile",
+        "bioconda_package":"hostile"
+    },
+    {
+        "biotoolsID":"unmf",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"itol",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"patchwork_alig",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"plm-arg",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"img_pr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"vtwins",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pandelos-frags",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaquad",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"reporterscore",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"migrene",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"argprofiler",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"snowflake",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"aries",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"virsorter",
+        "bioconda_package":"virsorter"
+    },
+    {
+        "biotoolsID":"hybracter",
+        "bioconda_package":"hybracter"
+    },
+    {
+        "biotoolsID":"metapathpredict",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"scalepopgen",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"expasy",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gbye",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"viruspredictor",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"fluspred",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"imgenomes",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"marcat",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metapathways",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"fargene",
+        "bioconda_package":"fargene"
+    },
+    {
+        "biotoolsID":"mob_suite",
+        "bioconda_package":"mob_suite"
+    },
+    {
+        "biotoolsID":"kraken-biom",
+        "bioconda_package":"kraken-biom"
+    },
+    {
+        "biotoolsID":"mykrobe-parser",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"t2t_report",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"instrain",
+        "bioconda_package":"instrain"
+    },
+    {
+        "biotoolsID":"kleborate",
+        "bioconda_package":"kleborate"
+    },
+    {
+        "biotoolsID":"valet",
+        "bioconda_package":"valet"
+    },
+    {
+        "biotoolsID":"plasflow",
+        "bioconda_package":"plasflow"
+    },
+    {
+        "biotoolsID":"dram",
+        "bioconda_package":"dram"
+    },
+    {
+        "biotoolsID":"qiime_add_on",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"coverm",
+        "bioconda_package":"coverm"
+    },
+    {
+        "biotoolsID":"concoct",
+        "bioconda_package":"concoct"
+    },
+    {
+        "biotoolsID":"sonneityping",
+        "bioconda_package":"sonneityping"
+    },
+    {
+        "biotoolsID":"maaslin2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"virannot",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mess",
+        "bioconda_package":"mess"
+    },
+    {
+        "biotoolsID":"freyja",
+        "bioconda_package":"freyja"
+    },
+    {
+        "biotoolsID":"decontaminator",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"markerscan",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mg-toolkit",
+        "bioconda_package":"mg-toolkit"
+    },
+    {
+        "biotoolsID":"taxpasta",
+        "bioconda_package":"taxpasta"
+    },
+    {
+        "biotoolsID":"nanodeep",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"marferret",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mimed",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"binning_refiner",
+        "bioconda_package":"binning_refiner"
+    },
+    {
+        "biotoolsID":"ancombc",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"lotus2",
+        "bioconda_package":"lotus2"
+    },
+    {
+        "biotoolsID":"format_metaphlan2_output",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"compare_humann2_outputs",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"combine_metaphlan_and_humann",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"qiime_core",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kraken-taxonomy-report",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaplasmidspades",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaviralspades",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kMetaShot",
+        "bioconda_package":"kmetashot"
+    },
+    {
+        "biotoolsID":"hmdb_faa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"resfinderfg_v2.0",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ihm_db",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"longdat",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"stemsim",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"fimpera",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"lca1",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pharokka",
+        "bioconda_package":"pharokka"
+    },
+    {
+        "biotoolsID":"krakentools",
+        "bioconda_package":"krakentools"
+    },
+    {
+        "biotoolsID":"cardshark",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"megan_server",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"igdp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"omicsbox",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaline",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ggmob",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaanalyst",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hifiasm-meta",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gold_db",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rfsc",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metagenemark",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"amr-meta",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Metagenomic_read_binning_using_sparse_coding",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"q2-fondue",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ribotaxa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"zebra",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"crisprcasstack",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"virmine_2.0",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hubdesign",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rabbitv",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mirror",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mcycdb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"easymicroplot",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"stecfinder",
+        "bioconda_package":"stecfinder"
+    },
+    {
+        "biotoolsID":"cant-hyd",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"aspicov",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"finemav",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"dbpup",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"iprobiotics",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kcoss",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"plsdb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"k2mem",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mbodymap",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"meta-nanosim",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metagenebank",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mintia",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mzinbva",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nanoclust",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bugsplit",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nanortax",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"clmb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"arts-db",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"3cac",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"sketching-based",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"orfm",
+        "bioconda_package":"orfm"
+    },
+    {
+        "biotoolsID":"mycc",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"minced",
+        "bioconda_package":"minced"
+    },
+    {
+        "biotoolsID":"virmap",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"squigglenet",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"syotti",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"whokaryote",
+        "bioconda_package":"whokaryote"
+    },
+    {
+        "biotoolsID":"flextaxd",
+        "bioconda_package":"flextaxd"
+    },
+    {
+        "biotoolsID":"idam",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"impp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mdbg",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metacoag",
+        "bioconda_package":"metacoag"
+    },
+    {
+        "biotoolsID":"metafunprimer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metatrass",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"minotour",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"deephost",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"netcom",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nf-core_mag",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pathfams",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"proovframe",
+        "bioconda_package":"proovframe"
+    },
+    {
+        "biotoolsID":"ptv",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rkomics",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"biomehorizon",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"biocat",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"big-map",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"beem-static",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bakdrive",
+        "bioconda_package":"bakdrive"
+    },
+    {
+        "biotoolsID":"xbs",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"karga",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mebipred",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metashot_prok-quality",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"diting",
+        "bioconda_package":"diting"
+    },
+    {
+        "biotoolsID":"rims-seq",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"seqdistk",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"taxibgc",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"zwa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"razor",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"tax4fun2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"arg-shine",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ReGEO",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"tamock",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"squeegee",
+        "bioconda_package":"squeegee"
+    },
+    {
+        "biotoolsID":"spumoni",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metabinner",
+        "bioconda_package":"metabinner"
+    },
+    {
+        "biotoolsID":"nanopanel2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"seqscreen",
+        "bioconda_package":"seqscreen"
+    },
+    {
+        "biotoolsID":"ruv-iii-nb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"renano",
+        "bioconda_package":"renano"
+    },
+    {
+        "biotoolsID":"gan-gmhi",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"disco_dsr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metagraph",
+        "bioconda_package":"metagraph"
+    },
+    {
+        "biotoolsID":"bacarscan",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"spraynpray",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"strong",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ivterm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"genemark-hm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gbs-sbg",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metamic",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metavelvet-dl",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mimic",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mmmvi",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nanospring",
+        "bioconda_package":"nanospring"
+    },
+    {
+        "biotoolsID":"phyloprimer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ort",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"orforise",
+        "bioconda_package":"orforise"
+    },
+    {
+        "biotoolsID":"ortsuite",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ancientmetagenomedir",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nf-core-eager",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nanodisco",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"agnostos-db",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"maisen",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"jasper",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hophage",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"homopolish",
+        "bioconda_package":"homopolish"
+    },
+    {
+        "biotoolsID":"hiczin",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hicbin",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"disbalance",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"digis",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"abba",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nf-rnaseqmetagen",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"csupb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"crisprbuilder-tb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"contigextender",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"consult",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"coconet-viral",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"blight",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"binnacle",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ariadne-assembly",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"agroseek",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"3mcor",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"soapdenovo2",
+        "bioconda_package":"soapdenovo2"
+    },
+    {
+        "biotoolsID":"otureporter",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metamaps",
+        "bioconda_package":"metamaps"
+    },
+    {
+        "biotoolsID":"metacv",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"blastkoala",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"glimmermg",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hclust2",
+        "bioconda_package":"hclust2"
+    },
+    {
+        "biotoolsID":"groopm",
+        "bioconda_package":"groopm"
+    },
+    {
+        "biotoolsID":"ghostkoala",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"focus",
+        "bioconda_package":"focus"
+    },
+    {
+        "biotoolsID":"metaQuantome",
+        "bioconda_package":"metaquantome"
+    },
+    {
+        "biotoolsID":"megago",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kantoo",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"deltaprot",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"halodom",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mosca",
+        "bioconda_package":"mosca"
+    },
+    {
+        "biotoolsID":"megar",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"coptr",
+        "bioconda_package":"coptr"
+    },
+    {
+        "biotoolsID":"constax2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nessm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nephele",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"tiara-metagenomics",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cantare",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"camamed",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ML_Repo",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaxplor",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mb-gan",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"big-mex",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Libra_k-mer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bbmap",
+        "bioconda_package":"bbmap"
+    },
+    {
+        "biotoolsID":"AmpliconTagger",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"myrt",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaron",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"macrel",
+        "bioconda_package":"macrel"
+    },
+    {
+        "biotoolsID":"kmtricks",
+        "bioconda_package":"kmtricks"
+    },
+    {
+        "biotoolsID":"strainflair",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ribovore",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ikernint",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"qc3c",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"propagate",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gutbalance",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"genppi",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"predictf",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phirbo",
+        "bioconda_package":"phirbo"
+    },
+    {
+        "biotoolsID":"deepmicrobes",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pgcgap",
+        "bioconda_package":"pgcgap"
+    },
+    {
+        "biotoolsID":"pasv",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"galaxytrakr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cascollect",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"resistomedb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pacific",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"p-finder",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"whondrs",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"wtp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"onn4mst",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pub2tools2020__nubeam",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"virstrain",
+        "bioconda_package":"virstrain"
+    },
+    {
+        "biotoolsID":"virid",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"virgo-catalogue",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"viralrecall",
+        "bioconda_package":"viralrecall"
+    },
+    {
+        "biotoolsID":"VIBRANT",
+        "bioconda_package":"vibrant"
+    },
+    {
+        "biotoolsID":"vhulk",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"g2s",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"fve-novel",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"fragte",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"fastv",
+        "bioconda_package":"fastv"
+    },
+    {
+        "biotoolsID":"valencia",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ust",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"netfrac",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ncbi-taxonomist",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nbzimm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nasqar",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"nanospc",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"uncalled",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ubin",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"tripletres",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ebwt2indel",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"treesapp",
+        "bioconda_package":"treesapp"
+    },
+    {
+        "biotoolsID":"dragom",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"trac",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"muffin",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"dpcfam",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mqf",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"deephagetp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"deephage",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"taxallnomy",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"tama",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"deepeca",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"microphenodb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"datma",
+        "bioconda_package":"datma"
+    },
+    {
+        "biotoolsID":"microbiomeanalyst",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"microbeannotator",
+        "bioconda_package":"microbeannotator"
+    },
+    {
+        "biotoolsID":"metavar",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metatryp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaprism",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metamvgl",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metalign",
+        "bioconda_package":"metalign"
+    },
+    {
+        "biotoolsID":"metalaffa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metagenonets",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metag",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metafunc",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metacachespark",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metabcc-lr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"meta-prism",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"meta-align",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"megapath",
+        "bioconda_package":"megapath"
+    },
+    {
+        "biotoolsID":"mcic",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"spdb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"soapmetas",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mantis_ga",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"maml",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"maawf",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cyanopath",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"csn",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"craft-genome",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"seeker",
+        "bioconda_package":"seeker"
+    },
+    {
+        "biotoolsID":"lime",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"lemmi",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"komb",
+        "bioconda_package":"komb"
+    },
+    {
+        "biotoolsID":"kmergo",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kmap",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"kldm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"keanu",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"scapp",
+        "bioconda_package":"scapp"
+    },
+    {
+        "biotoolsID":"sbmclone",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cheer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"checkv",
+        "bioconda_package":"checkv"
+    },
+    {
+        "biotoolsID":"sakeima",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cdsnake",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cdkam",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rnn-virseeker",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cammiq",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"camitax",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bugseq",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bttoxin_digger",
+        "bioconda_package":"bttoxin_digger"
+    },
+    {
+        "biotoolsID":"rfplasmid",
+        "bioconda_package":"rfplasmid"
+    },
+    {
+        "biotoolsID":"resistoxplorer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rescript",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"reindeer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rafah",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"idseq",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"idmil",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bedtoolsr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"barleynet",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"balrog",
+        "bioconda_package":"balrog"
+    },
+    {
+        "biotoolsID":"quanttb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"harmonies",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gutmega",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bacidb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"puffaligner",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pstrain",
+        "bioconda_package":"pstrain"
+    },
+    {
+        "biotoolsID":"psortm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"args-osp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"prism-seq",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gt-pro",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gretel",
+        "bioconda_package":"gretel"
+    },
+    {
+        "biotoolsID":"graphbin",
+        "bioconda_package":"graphbin"
+    },
+    {
+        "biotoolsID":"grabseqs",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"powmic",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"plasgun",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"planet-microbe",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"animalcules",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phyloflash",
+        "bioconda_package":"phyloflash"
+    },
+    {
+        "biotoolsID":"phigaro",
+        "bioconda_package":"phigaro"
+    },
+    {
+        "biotoolsID":"pheri",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phanns",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"generfinder",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"genemark-ep",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"genelab",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pathofact",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"panrgp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pangia",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"alfie",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"PPanGGOLiN",
+        "bioconda_package":"ppanggolin"
+    },
+    {
+        "biotoolsID":"Xylella",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"thinspace",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"SPIEC-EASI",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Sentinel-1",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"diatools",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"KrakenUniq",
+        "bioconda_package":"krakenuniq"
+    },
+    {
+        "biotoolsID":"mlst_f",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"hops_malt",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Pneumocystis",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"AcetoBase",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ocean-resistome",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"PlasClass",
+        "bioconda_package":"plasclass"
+    },
+    {
+        "biotoolsID":"Plant_Regulomics",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phylogenize",
+        "bioconda_package":"phylogenize"
+    },
+    {
+        "biotoolsID":"COPO",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"CEBA",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"BowSaw",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gaia-metagenome",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"PanTools",
+        "bioconda_package":"pantools"
+    },
+    {
+        "biotoolsID":"OmicsX",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"OMH",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"FunGeCo",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"NGSReadsTreatment",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"VariMerge",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"TZMD",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"FQStat",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mPies",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mmdb_mouse",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Flint",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"FlashWeave",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MiniScrub",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"FeGenie",
+        "bioconda_package":"fegenie"
+    },
+    {
+        "biotoolsID":"facs-amp",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"TMAT",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"EviMass",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"themetagenomics",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"terrestrialmetagenomedb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MicroWineBar",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MicroPro",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"microbiomeDASim",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MIBiG_2.0",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MGLEX",
+        "bioconda_package":"mglex"
+    },
+    {
+        "biotoolsID":"MG-RAST_API_explorer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MetaTOR",
+        "bioconda_package":"metator"
+    },
+    {
+        "biotoolsID":"metaSPARSim",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MetaMed",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Metage2Metabo",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MetaErg",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MetaDEGalaxy",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MetaCRAST",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MetaCarvel",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Struo",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Dynamic_Meta-Storms",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"SpydrPick",
+        "bioconda_package":"spydrpick"
+    },
+    {
+        "biotoolsID":"SPeDE",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"MegaGTA",
+        "bioconda_package":"megagta"
+    },
+    {
+        "biotoolsID":"LULU",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"LRTK-SIM",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"daphnia-stressor-database",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"LEMON",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Divergence",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"DisCVR",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"DISCo-microbe",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"deSAMBA",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"SPAligner",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"SimkaMin",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"DeepMAsED",
+        "bioconda_package":"deepmased"
+    },
+    {
+        "biotoolsID":"SEPATH",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Dashing",
+        "bioconda_package":"dashing"
+    },
+    {
+        "biotoolsID":"CSMD",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"SCGid",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cloudSPAdes",
+        "bioconda_package":"cloudspades"
+    },
+    {
+        "biotoolsID":"kssd",
+        "bioconda_package":"kssd"
+    },
+    {
+        "biotoolsID":"instaGRAAL",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ILMF-VH",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rentrez",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"RemeDB",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ReFDash",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"q2-sample-classifier",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Cascabel",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"puma-Papillomavirus",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Holden",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"GRASE",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"GMrepo",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"GL-UVAB",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ARDaP",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"gfkb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"genome-sketching",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Genome_Constellation",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"extrarg",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"AGS_ACN",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"emgb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"siamcat",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"progenomes",
+        "bioconda_package":"progenomes"
+    },
+    {
+        "biotoolsID":"speci",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"conet_app",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"seq-annot",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"contigtax",
+        "bioconda_package":"contigtax"
+    },
+    {
+        "biotoolsID":"nbis-meta",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"SpaRC",
+        "bioconda_package":"sparc"
+    },
+    {
+        "biotoolsID":"vConTACT",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"AMDA",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ARGA",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"CCMetagen",
+        "bioconda_package":"ccmetagen"
+    },
+    {
+        "biotoolsID":"DEN-IM",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"GAPPA",
+        "bioconda_package":"gappa"
+    },
+    {
+        "biotoolsID":"iMKT",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Open-community_Profiling_Assessment_tooL",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"CAMISIM",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"biomas",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"TAR-VIR",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ranacapa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"HULK",
+        "bioconda_package":"hulk"
+    },
+    {
+        "biotoolsID":"GmT",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bin3C",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"EMBL2checklists",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"OMeta",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"Minerva",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"EPA-ng",
+        "bioconda_package":"epa-ng"
+    },
+    {
+        "biotoolsID":"premeta",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"itsxpress",
+        "bioconda_package":"itsxpress"
+    },
+    {
+        "biotoolsID":"q2_itsxpress",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"simka",
+        "bioconda_package":"simka"
+    },
+    {
+        "biotoolsID":"frogs_preprocess",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"frogs_biom_to_tsv",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"frogs_filters",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"frogs_biom_to_stdbiom",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metarep",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"BiomeShiny",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"NGLess",
+        "bioconda_package":"ngless"
+    },
+    {
+        "biotoolsID":"biomartr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"blannotator",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"dbcan2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"microbiome",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metasnv",
+        "bioconda_package":"metasnv"
+    },
+    {
+        "biotoolsID":"viromescan",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"seqfeatr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"pica",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"dsm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phyloseq",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"effectives346",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"effectivedb",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metavizr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metaviz",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metagenesense",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metlab",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"repeatanalyzer",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phylopythias",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"traitar",
+        "bioconda_package":"traitar"
+    },
+    {
+        "biotoolsID":"mergeomics_pipeline",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mothul_krona",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cafe_sequence_analysis",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"omicplotr",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"graftm",
+        "bioconda_package":"graftm"
+    },
+    {
+        "biotoolsID":"sparsedossa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"decontam",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cowpi",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"samsa2",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"vica",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"covenntree",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"syapse",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"coman",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mgtools",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"micca",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"mbbc",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"cometa",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"drvm",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"piphillin",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"icover",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"metamis",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"elviz",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"comet-universe",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"rdp_pyrosequencing_pipeline",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"trnadb-ce",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"bankit",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"phylotu",
+        "bioconda_package":null
+    },
+    {
+        "biotoolsID":"ribopicker",
+        "bioconda_package":null
     }
 ]
