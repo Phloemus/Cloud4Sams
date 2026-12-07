@@ -104,8 +104,7 @@
                 </button>
             </div>
             <p class="mb-2 text-sm text-amber-800">
-                This script is intended for a Biosphere VM and changes system configuration.
-                Review it before running.
+                This script is intended to build a biosphere VM.
             </p>
             <pre class="max-h-96 overflow-auto whitespace-pre-wrap break-words rounded-md bg-slate-950 p-4 text-xs text-slate-100"><code>{{ installScript }}</code></pre>
             <p v-if="copyMessage" role="status" class="mt-2 text-sm text-slate-600">
