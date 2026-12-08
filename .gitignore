@@ -7,3 +7,4 @@ should package lock json be
 .continue
 .github/agents
 *.lnk
+docs

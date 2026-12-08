@@ -147,43 +147,23 @@
             />
         </div>
         <div class="mt-6 grid grid-cols-3 gap-4">
-            <div
-                v-for="(tool, index) in exampleTools"
-                class="p-4 relative bg-slate-50 rounded-md border-2 border-slate-100"
-            >
-                <h3 class="font-semibold text-md text-slate-800 truncate">{{ tool.name }}</h3>
+            <div class="p-4 relative bg-slate-50 rounded-md border-2 border-slate-100">
+                <h3 class="font-semibold text-md text-slate-800 truncate">Dataset sur Zenodo</h3>
                 <div class="mt-3 flex gap-2">
-                    <div class="px-2 py-1 bg-sky-200 text-sky-500 text-sm rounded-sm">Tool</div>
-                </div>
-                <div class="mt-2 flex gap-2">
-                    <NuxtLink
-                        class="px-2 py-1 bg-purple-200 text-purple-500 text-sm rounded-sm hover:underline hover:cursor-pointer"
-                        v-for="topic in tool.topics"
-                        :to="topic.url"
-                    >
-                        {{ topic.name }}
-                    </NuxtLink>
-                </div>
-                <div class="mt-2 flex gap-2 flex flex-wrap overflow-x-hidden">
-                    <NuxtLink
-                        class="px-2 py-1 bg-gray-200 text-gray-500 text-sm rounded-sm hover:underline hover:cursor-pointer"
-                        v-for="tool in tool.tools"
-                        :to="tool.url"
-                    >
-                        {{ tool.name }}
-                    </NuxtLink>
+                    <div class="px-2 py-1 bg-sky-200 text-sky-500 text-sm rounded-sm">Dataset</div>
                 </div>
                 <p class="mt-6 mb-16 text-slate-600 text-md line-clamp-4">
-                    {{ tool.description }}
+                    Consulter le jeu de données sur Zenodo.
                 </p>
                 <div class="absolute bottom-4 flex gap-2">
-                    <NuxtLink
-                        :to="`/example-tool/${index + 1}`"
+                    <a
+                        href="https://zenodo.org/records/14197452"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         class="px-4 py-2 bg-white hover:bg-slate-50 text-slate-900 text-sm border-2 border-slate-900 rounded-md"
                     >
                         More info
-                    </NuxtLink>
-                    <button class="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md">Use this tool</button>
+                    </a>
                 </div>
             </div>
         </div>
