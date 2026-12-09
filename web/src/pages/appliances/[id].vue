@@ -148,12 +148,12 @@
         </div>
         <div class="mt-6 grid grid-cols-3 gap-4">
             <div class="p-4 relative bg-slate-50 rounded-md border-2 border-slate-100">
-                <h3 class="font-semibold text-md text-slate-800 truncate">Dataset sur Zenodo</h3>
+                <h3 class="font-semibold text-md text-slate-800 truncate">Dataset</h3>
                 <div class="mt-3 flex gap-2">
                     <div class="px-2 py-1 bg-sky-200 text-sky-500 text-sm rounded-sm">Dataset</div>
                 </div>
                 <p class="mt-6 mb-16 text-slate-600 text-md line-clamp-4">
-                    Consulter le jeu de données sur Zenodo.
+                   See on zenodo.
                 </p>
                 <div class="absolute bottom-4 flex gap-2">
                     <a
