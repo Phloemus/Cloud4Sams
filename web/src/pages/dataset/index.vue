@@ -35,7 +35,7 @@
             </div>
             <p v-if="pending" class="my-4 text-slate-600" role="status">Loading ENA studies…</p>
             <p v-else-if="error" class="my-4 text-red-700" role="alert">
-                Unable to load ENA studies. Please try again later.
+                Unable to load ENA studies from ENA Portal. {{ getEnaErrorDiagnostic(error) }}
             </p>
             <p v-else-if="!studies?.length" class="my-4 text-slate-600">No matching ENA studies were found.</p>
         </section>

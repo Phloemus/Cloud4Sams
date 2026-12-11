@@ -30,6 +30,18 @@ export interface EnaStudy {
 const isRecord = (value: unknown): value is JsonRecord =>
   typeof value === 'object' && value !== null && !Array.isArray(value)
 
+/** Expose uniquement le statut HTTP ; les messages bruts peuvent contenir des détails techniques inutiles. */
+export const getEnaErrorDiagnostic = (error: unknown): string => {
+  if (isRecord(error)) {
+    const status = error.statusCode ?? error.status
+    if (typeof status === 'number' && Number.isInteger(status) && status > 0) {
+      return `ENA Portal returned HTTP ${status}.`
+    }
+  }
+
+  return 'No HTTP status is available in the application error. Inspect the server logs (SSR) or browser network details (client navigation) for the underlying cause.'
+}
+
 const getString = (value: unknown): string | null =>
   typeof value === 'string' && value.trim() ? value.trim() : null
 
