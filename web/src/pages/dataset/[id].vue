@@ -9,7 +9,7 @@
         const parameter = route.params.id
         return Array.isArray(parameter) ? parameter[0] ?? '' : parameter ?? ''
     })
-    const { data: dataset, pending, error } = await useEnaStudy(accession)
+    const { data: dataset } = useEnaStudy(accession)
     const enaBrowserUrl = computed(() =>
         dataset.value
             ? `https://www.ebi.ac.uk/ena/browser/view/${encodeURIComponent(dataset.value.study_accession)}`
@@ -18,11 +18,7 @@
 </script>
 
 <template>
-    <div v-if="pending" class="my-8 text-slate-600" role="status">Loading ENA study…</div>
-    <div v-else-if="error" class="my-8 text-red-700" role="alert">
-        Unable to load this ENA study. Please try again later.
-    </div>
-    <div v-else-if="!dataset" class="my-8 text-slate-600" role="status">
+    <div v-if="!dataset" class="my-8 text-slate-600" role="status">
         ENA study not found for accession {{ accession }}.
     </div>
     <div v-else>
