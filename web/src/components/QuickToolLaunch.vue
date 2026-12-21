@@ -85,9 +85,6 @@
             :action="BIOSPHERE_LAUNCH_INTENT_ACTION"
             class="mt-4"
         >
-            <p class="mb-2 text-sm text-slate-600">
-                Les datasets sélectionnés restent partagés ici et ne sont pas envoyés à Biosphere. Une connexion à Biosphere peut être nécessaire.
-            </p>
             <h3 id="biosphere-payload-label" class="mb-2 text-sm font-semibold text-slate-800">
                 Aperçu du payload envoyé à Biosphere
             </h3>
