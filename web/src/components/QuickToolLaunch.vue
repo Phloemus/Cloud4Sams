@@ -1,5 +1,6 @@
 <script setup lang="ts">
     import { computed, ref } from 'vue'
+    import { createBiosphereLaunchPayload } from '~/composables/buildCatalog'
 
     const BIOSPHERE_LAUNCH_INTENT_ACTION =
         'https://biosphere.france-bioinformatique.fr/kube/api/launch-intent'
@@ -12,30 +13,14 @@
     const quickLauncherDatasetsList = useState("quickLauncherDatasetsList", () => [])
     const isPreviewOpen = ref(false)
     const showMissingPackageMessage = ref(false)
-    const hasBiocondaPackage = computed(() =>
-        typeof props.biocondaPackage === 'string' && props.biocondaPackage.trim().length > 0
+    const biosphereLaunchPayload = computed(() =>
+        createBiosphereLaunchPayload(props.biocondaPackage ?? null)
     )
-    const launchIntentPayload = computed(() => {
-        const biocondaPackage = props.biocondaPackage
-        if (!hasBiocondaPackage.value || !biocondaPackage) return ''
-
-        const packageSlug = biocondaPackage
-            .toLowerCase()
-            .replace(/[^a-z0-9]+/g, '-')
-            .replace(/^-+|-+$/g, '')
-        const name = `taxprofiling-${packageSlug || 'tool'}`
-            .slice(0, 63)
-            .replace(/-+$/g, '')
-
-        return JSON.stringify({
-            name,
-            site: 'ifb-core-cloudbis',
-            app: 'ubuntu-24.04',
-            flavor: 'ifb.m4.large',
-            extra_vars: { APP_ENABLE_DOCKER: 'true' },
-            conda_package: biocondaPackage
-        }, null, 2)
-    })
+    const hasBiocondaPackage = computed(() => biosphereLaunchPayload.value !== null)
+    const launchIntentPayload = computed(() => biosphereLaunchPayload.value
+        ? JSON.stringify(biosphereLaunchPayload.value, null, 2)
+        : ''
+    )
 
     /****** State modifier functions ************************************************************************************** /
      * 

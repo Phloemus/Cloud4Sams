@@ -272,6 +272,39 @@ echo "Installation completed: $PACKAGE_NAME"
 `
 }
 
+export interface BiosphereLaunchPayload {
+  name: string
+  site: 'ifb-core-cloudbis'
+  app: 'ubuntu-24.04'
+  flavor: 'ifb.m4.large'
+  extra_vars: { APP_ENABLE_DOCKER: 'true' }
+  conda_package: string
+}
+
+/** Construit le payload de lancement en conservant le nom de paquet d'origine. */
+export const createBiosphereLaunchPayload = (
+  packageName: string | null
+): BiosphereLaunchPayload | null => {
+  if (packageName === null || packageName.trim().length === 0) return null
+
+  const packageSlug = packageName
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+  const name = `taxprofiling-${packageSlug || 'tool'}`
+    .slice(0, 63)
+    .replace(/-+$/g, '')
+
+  return {
+    name,
+    site: 'ifb-core-cloudbis',
+    app: 'ubuntu-24.04',
+    flavor: 'ifb.m4.large',
+    extra_vars: { APP_ENABLE_DOCKER: 'true' },
+    conda_package: packageName
+  }
+}
+
 const getToolIdFromPath = (path: string): string =>
   path.split(/[\\/]/).pop()?.replace(/\.json$/i, '') || ''
 
