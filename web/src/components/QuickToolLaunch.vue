@@ -1,19 +1,23 @@
 <script setup lang="ts">
-    import { computed } from 'vue'
+    import { computed, ref } from 'vue'
 
     const BIOSPHERE_LAUNCH_INTENT_ACTION =
         'https://biosphere.france-bioinformatique.fr/kube/api/launch-intent'
+    const MISSING_PACKAGE_MESSAGE = 'Pas de package Bioconda trouvé.'
 
     const props = defineProps<{
-        launchUrl?: string
         biocondaPackage?: string | null
     }>()
 
-    const isToolLaunchPanelOpened = useState("isToolLaunchPanelOpened")
     const quickLauncherDatasetsList = useState("quickLauncherDatasetsList", () => [])
+    const isPreviewOpen = ref(false)
+    const showMissingPackageMessage = ref(false)
+    const hasBiocondaPackage = computed(() =>
+        typeof props.biocondaPackage === 'string' && props.biocondaPackage.trim().length > 0
+    )
     const launchIntentPayload = computed(() => {
         const biocondaPackage = props.biocondaPackage
-        if (!biocondaPackage) return ''
+        if (!hasBiocondaPackage.value || !biocondaPackage) return ''
 
         const packageSlug = biocondaPackage
             .toLowerCase()
@@ -30,7 +34,7 @@
             flavor: 'ifb.m4.large',
             extra_vars: { APP_ENABLE_DOCKER: 'true' },
             conda_package: biocondaPackage
-        })
+        }, null, 2)
     })
 
     /****** State modifier functions ************************************************************************************** /
@@ -42,10 +46,14 @@
      *  
     */
 
-    function displayToolLaunchPanel(event) {
-        if(event.currentTarget === event.target) {
-            isToolLaunchPanelOpened.value = true
+    function toggleLaunchPreview(): void {
+        if (!hasBiocondaPackage.value) {
+            showMissingPackageMessage.value = true
+            return
         }
+
+        showMissingPackageMessage.value = false
+        isPreviewOpen.value = !isPreviewOpen.value
     }
 
     function changeQuickLauncherDatasetsList(dataset) {
@@ -75,36 +83,40 @@
                 <input @click="changeQuickLauncherDatasetsList(dataset)" type="checkbox" class="accent-blue-500" checked />
             </div>
         </div>
+        <button
+            type="button"
+            :aria-expanded="isPreviewOpen"
+            @click="toggleLaunchPreview"
+            class="mt-4 px-4 py-2 w-full bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
+        >
+            {{ isPreviewOpen ? "Masquer l’aperçu" : "Prévisualiser le formulaire Biosphere" }}
+        </button>
+        <p v-if="showMissingPackageMessage" role="status" class="mt-3 text-sm text-slate-600">
+            {{ MISSING_PACKAGE_MESSAGE }}
+        </p>
         <form
-            v-if="props.biocondaPackage"
+            v-if="isPreviewOpen && hasBiocondaPackage"
             method="post"
             :action="BIOSPHERE_LAUNCH_INTENT_ACTION"
             class="mt-4"
         >
-            <input type="hidden" name="payload" :value="launchIntentPayload" />
             <p class="mb-2 text-sm text-slate-600">
-                Continue to Biosphere to request a tool instance. Sign-in may be required; selected datasets are not sent.
+                Les datasets sélectionnés restent partagés ici et ne sont pas envoyés à Biosphere. Une connexion à Biosphere peut être nécessaire.
             </p>
+            <h3 id="biosphere-payload-label" class="mb-2 text-sm font-semibold text-slate-800">
+                Aperçu du payload envoyé à Biosphere
+            </h3>
+            <pre
+                aria-labelledby="biosphere-payload-label"
+                class="mb-4 overflow-x-auto whitespace-pre-wrap break-all rounded-md bg-slate-100 p-3 text-xs text-slate-800"
+            >{{ launchIntentPayload }}</pre>
+            <input type="hidden" name="payload" :value="launchIntentPayload" />
             <button
                 type="submit"
                 class="px-4 py-2 w-full block text-center bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
             >
-                Continue to Biosphere
+                Soumettre à Biosphere
             </button>
         </form>
-        <a
-            v-else-if="props.launchUrl"
-            :href="launchUrl"
-            class="px-4 py-2 w-full block text-center bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
-        >
-            Launch the tool
-        </a>
-        <button
-            v-else
-            @click="displayToolLaunchPanel"
-            class="px-4 py-2 w-full bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
-        >
-            Launch the tool
-        </button>
     </div>
 </template>

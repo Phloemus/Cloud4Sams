@@ -3,8 +3,7 @@
     import {
         getCatalogToolById,
         getTaxProfilingCatalog,
-        getTaxProfilingDatabaseById,
-        getTaxProfilingToolById
+        getTaxProfilingDatabaseById
     } from '~/composables/buildCatalog'
         import { useBioToolsTool } from '~/composables/useBioToolsTool'
     import Sidebar from "../components/Sidebar.vue"
@@ -17,17 +16,13 @@
     const route = useRoute()
 
     const catalog = getTaxProfilingCatalog()
-    const taxProfilingLaunchUrl = 'https://biosphere.france-bioinformatique.fr/catalogue/appliance/239/'
-        const toolId = computed(() =>
-            route.path.startsWith('/tool/') ? String(route.params.id ?? '') : ''
-        )
-        const taxProfilingTool = computed(() =>
-            getTaxProfilingToolById(catalog, toolId.value)
-        )
-        const catalogTool = computed(() =>
-            getCatalogToolById(catalog, toolId.value)
-        )
-        const { data: tool } = await useBioToolsTool(toolId)
+    const toolId = computed(() =>
+        route.path.startsWith('/tool/') ? String(route.params.id ?? '') : ''
+    )
+    const catalogTool = computed(() =>
+        getCatalogToolById(catalog, toolId.value)
+    )
+    const { data: tool } = await useBioToolsTool(toolId)
     const database = computed(() =>
         getTaxProfilingDatabaseById(catalog, String(route.params.id ?? ''))
     )
@@ -75,7 +70,6 @@
                         </div>
                         <div class="mt-6 p-8 bg-white border border-slate-200 rounded-md">
                             <QuickToolLaunch
-                                :launch-url="taxProfilingTool ? taxProfilingLaunchUrl : undefined"
                                 :bioconda-package="catalogTool?.biocondaPackage"
                             />
                         </div>
