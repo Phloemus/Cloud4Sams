@@ -291,7 +291,7 @@ export const createBiosphereLaunchPayload = (
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
-  const name = `taxprofiling-${packageSlug || 'tool'}`
+  const name = `${packageSlug || 'tool'}`
     .slice(0, 63)
     .replace(/-+$/g, '')
 
