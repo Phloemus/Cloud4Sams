@@ -1,5 +1,5 @@
 <script setup lang="ts">
-    import { computed, ref } from 'vue'
+    import { computed } from 'vue'
     import { createBiosphereLaunchPayload } from '~/composables/buildCatalog'
 
     const BIOSPHERE_LAUNCH_INTENT_ACTION =
@@ -11,12 +11,9 @@
     }>()
 
     const quickLauncherDatasetsList = useState("quickLauncherDatasetsList", () => [])
-    const isPreviewOpen = ref(false)
-    const showMissingPackageMessage = ref(false)
     const biosphereLaunchPayload = computed(() =>
         createBiosphereLaunchPayload(props.biocondaPackage ?? null)
     )
-    const hasBiocondaPackage = computed(() => biosphereLaunchPayload.value !== null)
     const launchIntentPayload = computed(() => biosphereLaunchPayload.value
         ? JSON.stringify(biosphereLaunchPayload.value, null, 2)
         : ''
@@ -30,16 +27,6 @@
      * 
      *  
     */
-
-    function toggleLaunchPreview(): void {
-        if (!hasBiocondaPackage.value) {
-            showMissingPackageMessage.value = true
-            return
-        }
-
-        showMissingPackageMessage.value = false
-        isPreviewOpen.value = !isPreviewOpen.value
-    }
 
     function changeQuickLauncherDatasetsList(dataset) {
         const index = quickLauncherDatasetsList.value.findIndex(item => item.id === dataset.id);
@@ -59,6 +46,9 @@
         <p class="my-4 text-slate-600 text-md line-clamp-4">
             Select datasets to review before requesting an instance of this tool.
         </p>
+        <p class="mb-4 text-sm text-slate-600">
+            Les datasets sélectionnés ne sont pas inclus dans la demande envoyée à Biosphere.
+        </p>
         <div 
             v-for="dataset in quickLauncherDatasetsList"
             class="my-6"
@@ -68,30 +58,15 @@
                 <input @click="changeQuickLauncherDatasetsList(dataset)" type="checkbox" class="accent-blue-500" checked />
             </div>
         </div>
-        <button
-            type="button"
-            :aria-expanded="isPreviewOpen"
-            @click="toggleLaunchPreview"
-            class="mt-4 px-4 py-2 w-full bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
-        >
-            {{ isPreviewOpen ? "Masquer l’aperçu" : "Prévisualiser le formulaire Biosphere" }}
-        </button>
-        <p v-if="showMissingPackageMessage" role="status" class="mt-3 text-sm text-slate-600">
+        <p v-if="!biosphereLaunchPayload" role="status" class="mt-3 text-sm text-slate-600">
             {{ MISSING_PACKAGE_MESSAGE }}
         </p>
         <form
-            v-if="isPreviewOpen && hasBiocondaPackage"
+            v-else
             method="post"
             :action="BIOSPHERE_LAUNCH_INTENT_ACTION"
             class="mt-4"
         >
-            <h3 id="biosphere-payload-label" class="mb-2 text-sm font-semibold text-slate-800">
-                Aperçu du payload envoyé à Biosphere
-            </h3>
-            <pre
-                aria-labelledby="biosphere-payload-label"
-                class="mb-4 overflow-x-auto whitespace-pre-wrap break-all rounded-md bg-slate-100 p-3 text-xs text-slate-800"
-            >{{ launchIntentPayload }}</pre>
             <input type="hidden" name="payload" :value="launchIntentPayload" />
             <button
                 type="submit"
