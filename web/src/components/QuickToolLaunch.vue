@@ -1,6 +1,7 @@
 <script setup lang="ts">
-    import { computed } from 'vue'
+    import { computed, watch } from 'vue'
     import { createBiosphereLaunchPayload } from '~/composables/buildCatalog'
+    import { useCatalogSelection } from '~/composables/useCatalogSelection'
 
     const BIOSPHERE_LAUNCH_INTENT_ACTION =
         'https://biosphere.france-bioinformatique.fr/kube/api/launch-intent'
@@ -11,6 +12,16 @@
     }>()
 
     const quickLauncherDatasetsList = useState("quickLauncherDatasetsList", () => [])
+    const { selection } = useCatalogSelection()
+    const datasetLaunchMessage = ref('')
+    watch(
+        () => selection.value.dataset,
+        (dataset) => {
+            if (!dataset) {
+                datasetLaunchMessage.value = ''
+            }
+        }
+    )
     const biosphereLaunchPayload = computed(() =>
         createBiosphereLaunchPayload(props.biocondaPackage ?? null)
     )
@@ -35,7 +46,19 @@
         } else {
             quickLauncherDatasetsList.value.push(dataset)
         }
+
         console.log(quickLauncherDatasetsList.value)
+    }
+
+    function guardDatasetSubmission(event: SubmitEvent): void {
+        if (!selection.value.dataset) {
+            datasetLaunchMessage.value = ''
+            return
+        }
+
+        event.preventDefault()
+        datasetLaunchMessage.value =
+            'Pour l’instant, il n’est pas possible de soumettre un dataset à Biosphere.'
     }
 
 </script>
@@ -63,6 +86,7 @@
             method="post"
             :action="BIOSPHERE_LAUNCH_INTENT_ACTION"
             class="mt-4"
+            @submit="guardDatasetSubmission"
         >
             <input type="hidden" name="payload" :value="launchIntentPayload" />
             <button
@@ -72,5 +96,8 @@
                 Soumettre à Biosphere
             </button>
         </form>
+        <p v-if="datasetLaunchMessage" role="alert" class="mt-3 text-sm text-red-700">
+            {{ datasetLaunchMessage }}
+        </p>
     </div>
 </template>

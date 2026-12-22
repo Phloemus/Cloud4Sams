@@ -2,6 +2,7 @@
     import { useRoute } from 'vue-router'
     import { getTaxProfilingCatalog, getTaxProfilingToolById } from '~/composables/buildCatalog'
     import { useBioToolsTool } from '~/composables/useBioToolsTool'
+    import { useCatalogSelection } from '~/composables/useCatalogSelection'
 
     definePageMeta({
         layout: 'example-tool'
@@ -10,6 +11,7 @@
     const route = useRoute()
     const biotoolsId = computed(() => String(route.params.id ?? ''))
     const { data: tool, pending, error } = await useBioToolsTool(biotoolsId)
+    const { selection, selectTool, unselectTool } = useCatalogSelection()
     const catalog = getTaxProfilingCatalog()
     const taxProfilingTool = computed(() =>
         getTaxProfilingToolById(catalog, biotoolsId.value)
@@ -19,7 +21,7 @@
 <template>
     <p v-if="pending" class="text-slate-600">Loading tool details...</p>
     <div v-else-if="tool">
-    <div class="flex justify-between items-start">
+    <div class="flex flex-wrap justify-between items-start gap-4">
         <div>
             <h1 class="mb-1 text-2xl text-slate-900 font-bold">{{ tool.name }}</h1>
             <div class="flex gap-2">
@@ -43,6 +45,14 @@
             {{ tool.global_id }}
         </NuxtLink>
     </div>
+    <button
+        type="button"
+        class="px-4 py-2 rounded-md bg-slate-900 text-sm text-white hover:bg-slate-800"
+        :aria-pressed="selection.tool?.id === tool.biotoolsID"
+        @click="selection.tool?.id === tool.biotoolsID ? unselectTool() : selectTool(tool.biotoolsID, tool.name)"
+    >
+        {{ selection.tool?.id === tool.biotoolsID ? 'Unselect tool' : 'Select tool' }}
+    </button>
     <div>
         <p class="my-8 text-lg text-slate-700 line-clamp-6">{{ tool.description }}</p>
     </div>

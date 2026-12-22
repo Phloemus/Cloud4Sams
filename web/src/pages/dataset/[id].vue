@@ -2,7 +2,8 @@
     import { computed } from 'vue'
     import { useRoute } from 'vue-router'
 
-    import ActionButton from "../../components/ActionButton.vue"
+    import SelectedItemsPanel from '~/components/SelectedItemsPanel.vue'
+    import { useCatalogSelection } from '~/composables/useCatalogSelection'
 
     const route = useRoute()
     const accession = computed(() => {
@@ -10,6 +11,7 @@
         return Array.isArray(parameter) ? parameter[0] ?? '' : parameter ?? ''
     })
     const { data: dataset } = useEnaStudy(accession)
+    const { selection, selectDataset, unselectDataset } = useCatalogSelection()
     const enaBrowserUrl = computed(() =>
         dataset.value
             ? `https://www.ebi.ac.uk/ena/browser/view/${encodeURIComponent(dataset.value.study_accession)}`
@@ -21,7 +23,8 @@
     <div v-if="!dataset" class="my-8 text-slate-600" role="status">
         ENA study not found for accession {{ accession }}.
     </div>
-    <div v-else>
+    <div v-else class="mt-10 grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_20rem]">
+      <div class="min-w-0">
         <div class="flex justify-between items-start">
             <div>
                 <h1 class="mb-1 text-2xl text-slate-900 font-bold">{{ dataset.study_title }}</h1>
@@ -77,15 +80,27 @@
                     <p class="my-4 text-slate-800">
                         The data of this project can be analysed using a tool in the biosphere.
                     </p>
-                    <div class="flex justify-end">
-                        <ActionButton
-                            content="Choose a tool"
-                            @click=""
+                    <div class="flex flex-wrap justify-end gap-3">
+                        <button
+                            type="button"
+                            class="px-4 py-2 border-2 border-slate-900 text-slate-900 text-sm rounded-md hover:bg-slate-50"
+                            :aria-pressed="selection.dataset?.id === dataset.study_accession"
+                            @click="selection.dataset?.id === dataset.study_accession ? unselectDataset() : selectDataset(dataset)"
                         >
-                        </ActionButton>
+                            {{ selection.dataset?.id === dataset.study_accession ? 'Unselect dataset' : 'Select dataset' }}
+                        </button>
+                        <NuxtLink
+                            to="/tool"
+                            class="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
+                            @click="selectDataset(dataset)"
+                        >
+                            Choose a tool
+                        </NuxtLink>
                     </div>
                 </div>
             </div>
         </div>
+      </div>
+      <SelectedItemsPanel class="self-start" />
     </div>
 </template>

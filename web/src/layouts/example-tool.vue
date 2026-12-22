@@ -11,6 +11,7 @@
     import ToolStats from "../components/ToolStats.vue"
     import QuickToolLaunch from "../components/QuickToolLaunch.vue"
     import MoreInformation from "../components/MoreInformation.vue"
+    import SelectedItemsPanel from "../components/SelectedItemsPanel.vue"
     import { useRoute } from 'vue-router'
     
     const route = useRoute()
@@ -65,6 +66,9 @@
                         </main>
                     </div>
                     <div class="my-10 w-96 shrink-0">
+                        <div v-if="route.path.startsWith('/tool/')" class="mb-6">
+                            <SelectedItemsPanel />
+                        </div>
                         <div class="p-8 bg-white border border-slate-200 rounded-md">
                             <ToolStats />
                         </div>
