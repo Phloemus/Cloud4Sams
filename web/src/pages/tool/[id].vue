@@ -35,6 +35,7 @@
             <div class="mt-4 flex gap-2">
                 <span class="px-4 py-1 bg-teal-200 text-teal-500 hover:underline rounded-sm">public</span>
                 <span class="px-4 py-1 bg-sky-200 text-sky-500 hover:underline rounded-sm">{{ tool.type }}</span>
+                
             </div>
         </div>
         <NuxtLink 
@@ -47,7 +48,7 @@
     </div>
     <button
         type="button"
-        class="px-4 py-2 rounded-md bg-slate-900 text-sm text-white hover:bg-slate-800"
+        class="mt-4 px-4 py-2 rounded-md bg-slate-900 text-sm text-white hover:bg-slate-800"
         :aria-pressed="selection.tool?.id === tool.biotoolsID"
         @click="selection.tool?.id === tool.biotoolsID ? unselectTool() : selectTool(tool.biotoolsID, tool.name)"
     >
