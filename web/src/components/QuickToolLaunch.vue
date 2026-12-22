@@ -67,7 +67,7 @@
     <div class="w-full">
         <h2 class="text-xl text-slate-900 font-bold">Quick launch</h2>
         <p class="my-4 text-slate-600 text-md line-clamp-4">
-            This button will send a http form to Biosphere API, to ask for a new VM sited to your requests. Please note that datasets are ,ot yet supported.
+            This button will send a request to Biosphere API, to ask for a new VM suited to your needs. Please note that datasets are not yet supported by Biosphere.
         </p>
         <div 
             v-for="dataset in quickLauncherDatasetsList"
@@ -93,7 +93,7 @@
                 type="submit"
                 class="px-4 py-2 w-full block text-center bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
             >
-                Soumettre à Biosphere
+                Submit to Biosphere
             </button>
         </form>
         <p v-if="datasetLaunchMessage" role="alert" class="mt-3 text-sm text-red-700">
