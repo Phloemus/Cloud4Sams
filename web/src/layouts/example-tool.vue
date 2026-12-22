@@ -69,9 +69,9 @@
                         <div v-if="route.path.startsWith('/tool/')" class="mb-6">
                             <SelectedItemsPanel />
                         </div>
-                        <div class="p-8 bg-white border border-slate-200 rounded-md">
+                        <!-- <div class="p-8 bg-white border border-slate-200 rounded-md">
                             <ToolStats />
-                        </div>
+                        </div> -->
                         <div class="mt-6 p-8 bg-white border border-slate-200 rounded-md">
                             <QuickToolLaunch
                                 :bioconda-package="catalogTool?.biocondaPackage"
