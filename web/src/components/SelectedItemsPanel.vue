@@ -34,13 +34,14 @@ const datasetName = computed(() =>
           Unselect
         </button>
       </div>
-      <p v-else class="mt-3 text-sm text-slate-600">No dataset selected.</p>
-      <NuxtLink
-        to="/dataset"
-        class="mt-4 inline-block text-sm font-semibold text-sky-700 hover:underline"
-      >
-        Choose a dataset
-      </NuxtLink>
+      <p v-else class="mt-3 text-sm text-slate-600">No dataset selected.
+        <NuxtLink
+          to="/dataset"
+          class="mt-4 inline-block text-sm font-semibold text-sky-700 hover:underline"
+        >
+          Choose a dataset
+        </NuxtLink>
+      </p>
     </section>
 
     <section class="mt-8">
