@@ -67,7 +67,7 @@
     <div class="w-full">
         <h2 class="text-xl text-slate-900 font-bold">Quick launch</h2>
         <p class="my-4 text-slate-600 text-md line-clamp-4">
-            Select datasets to review before requesting an instance of this tool.
+            This button will send a http form to Biosphere API, to ask for a new VM sited to your requests. Please note that datasets are ,ot yet supported.
         </p>
         <div 
             v-for="dataset in quickLauncherDatasetsList"
