@@ -1,16 +1,23 @@
 <script setup lang="ts">
-    import { ref } from 'vue'
-    import { createBiosphereInstallScript } from '~/composables/buildCatalog'
+    import { computed } from 'vue'
+    import { createBiosphereLaunchPayload } from '~/composables/buildCatalog'
+
+    const BIOSPHERE_LAUNCH_INTENT_ACTION =
+        'https://biosphere.france-bioinformatique.fr/kube/api/launch-intent'
+    const MISSING_PACKAGE_MESSAGE = 'Pas de package Bioconda trouvé.'
 
     const props = defineProps<{
-        launchUrl?: string
         biocondaPackage?: string | null
     }>()
 
-    const isToolLaunchPanelOpened = useState("isToolLaunchPanelOpened")
     const quickLauncherDatasetsList = useState("quickLauncherDatasetsList", () => [])
-    const installScript = ref<string | null>(null)
-    const copyMessage = ref('')
+    const biosphereLaunchPayload = computed(() =>
+        createBiosphereLaunchPayload(props.biocondaPackage ?? null)
+    )
+    const launchIntentPayload = computed(() => biosphereLaunchPayload.value
+        ? JSON.stringify(biosphereLaunchPayload.value, null, 2)
+        : ''
+    )
 
     /****** State modifier functions ************************************************************************************** /
      * 
@@ -20,28 +27,6 @@
      * 
      *  
     */
-
-    function displayToolLaunchPanel(event) {
-        if(event.currentTarget === event.target) {
-            isToolLaunchPanelOpened.value = true
-        }
-    }
-
-    function generateInstallScript() {
-        installScript.value = createBiosphereInstallScript(props.biocondaPackage ?? null)
-        copyMessage.value = ''
-    }
-
-    async function copyInstallScript() {
-        if (!installScript.value) return
-
-        try {
-            await navigator.clipboard.writeText(installScript.value)
-            copyMessage.value = 'Script copied.'
-        } catch {
-            copyMessage.value = 'Could not copy the script. Select and copy it manually.'
-        }
-    }
 
     function changeQuickLauncherDatasetsList(dataset) {
         const index = quickLauncherDatasetsList.value.findIndex(item => item.id === dataset.id);
@@ -59,7 +44,7 @@
     <div class="w-full">
         <h2 class="text-xl text-slate-900 font-bold">Quick launch</h2>
         <p class="my-4 text-slate-600 text-md line-clamp-4">
-            You can launch an instance of this tool with the selected datasets you choosed
+            Select datasets to review before requesting an instance of this tool.
         </p>
         <div 
             v-for="dataset in quickLauncherDatasetsList"
@@ -70,46 +55,22 @@
                 <input @click="changeQuickLauncherDatasetsList(dataset)" type="checkbox" class="accent-blue-500" checked />
             </div>
         </div>
-        <button
-            v-if="props.biocondaPackage"
-            type="button"
-            @click="generateInstallScript"
-            class="px-4 py-2 w-full block text-center bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
-        >
-            Generate Biosphere install script
-        </button>
-        <a
-            v-else-if="props.launchUrl"
-            :href="launchUrl"
-            class="px-4 py-2 w-full block text-center bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
-        >
-            Launch the tool
-        </a>
-        <button
+        <p v-if="!biosphereLaunchPayload" role="status" class="mt-3 text-sm text-slate-600">
+            {{ MISSING_PACKAGE_MESSAGE }}
+        </p>
+        <form
             v-else
-            @click="displayToolLaunchPanel"
-            class="px-4 py-2 w-full bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
+            method="post"
+            :action="BIOSPHERE_LAUNCH_INTENT_ACTION"
+            class="mt-4"
         >
-            Launch the tool
-        </button>
-        <div v-if="installScript" class="mt-5">
-            <div class="mb-2 flex items-center justify-between gap-3">
-                <h3 class="font-semibold text-slate-900">Biosphere install script</h3>
-                <button
-                    type="button"
-                    @click="copyInstallScript"
-                    class="px-3 py-1 border border-slate-300 text-slate-700 text-sm rounded-md hover:bg-slate-100"
-                >
-                    Copy
-                </button>
-            </div>
-            <p class="mb-2 text-sm text-amber-800">
-                This script is intended to build a biosphere VM.
-            </p>
-            <pre class="max-h-96 overflow-auto whitespace-pre-wrap break-words rounded-md bg-slate-950 p-4 text-xs text-slate-100"><code>{{ installScript }}</code></pre>
-            <p v-if="copyMessage" role="status" class="mt-2 text-sm text-slate-600">
-                {{ copyMessage }}
-            </p>
-        </div>
+            <input type="hidden" name="payload" :value="launchIntentPayload" />
+            <button
+                type="submit"
+                class="px-4 py-2 w-full block text-center bg-slate-900 hover:bg-slate-800 text-white text-sm rounded-md"
+            >
+                Soumettre à Biosphere
+            </button>
+        </form>
     </div>
 </template>
