@@ -30,12 +30,12 @@
         <div class="flex items-center gap-6">
 
             <!-- Search bar -->
-            <SearchInput 
+            <!-- <SearchInput 
                 :searchTerm="searchTerm"
                 @input="filterOntologyList"
                 placeholder="Search for a dataset.."
                 :results="ontologyClasses"
-            />
+            /> -->
 
             <!-- Navigation -->
             <div class="flex items-center gap-4">
