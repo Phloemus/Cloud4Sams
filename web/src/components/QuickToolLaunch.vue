@@ -46,9 +46,6 @@
         <p class="my-4 text-slate-600 text-md line-clamp-4">
             Select datasets to review before requesting an instance of this tool.
         </p>
-        <p class="mb-4 text-sm text-slate-600">
-            Les datasets sélectionnés ne sont pas inclus dans la demande envoyée à Biosphere.
-        </p>
         <div 
             v-for="dataset in quickLauncherDatasetsList"
             class="my-6"

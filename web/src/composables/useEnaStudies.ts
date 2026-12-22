@@ -1,7 +1,7 @@
 import { computed, toValue } from 'vue'
 import type { MaybeRefOrGetter } from 'vue'
 
-import enaStudiesData from '../utils/ena_studies.json'
+import enaStudiesData from '../static/ena_studies.json'
 
 type JsonRecord = Record<string, unknown>
 
